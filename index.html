@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Satria Studios — Film & Game</title>
+  <meta name="description" content="Student-led teen studio. One film, making more. We craft cinematic stories and playable worlds." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- background orbs -->
+<div class="orb orb-a" aria-hidden="true"></div>
+<div class="orb orb-b" aria-hidden="true"></div>
+<div class="orb orb-c" aria-hidden="true"></div>
+
+<!-- Splash (no tagline) -->
+<div class="splash" id="splash" aria-live="polite" role="status" data-splash-duration="5000">
+  <div class="splash-inner">
+    <img class="splash-logo-img" src="https://uploads.onecompiler.io/43ubepym7/43ubepfgx/1000005283.png" alt="Satria Studios" />
+  </div>
+</div>
+
+<!-- Top bar -->
+<header class="topbar">
+  <div class="topbar__wrap">
+    <div class="brand">
+      <img class="pfp" src="https://uploads.onecompiler.io/43ubepym7/43ubepfgx/493667539005201.webp" alt="Satria icon"/>
+      <span class="brand__name">SATRIA STUDIOS</span>
+    </div>
+    <nav class="topnav" id="snav">
+      <button class="navbtn active" data-scroll="#top">Home</button>
+      <button class="navbtn" data-scroll="#about">About</button>
+      <button class="navbtn" data-scroll="#gallery">Gallery</button>
+      <button class="navbtn" data-scroll="#services">Services</button>
+      <button class="navbtn" data-scroll="#contact">Contact</button>
+    </nav>
+  </div>
+</header>
+
+<!-- Page (fades in after splash) -->
+<div class="page" id="page">
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero-section">
+      <div class="wrap hero reveal">
+        <div class="hero-left">
+          <!-- BG video only behind title block -->
+          <div class="hero-video-bg" aria-hidden="true">
+            <div class="hero-video-frame">
+              <iframe
+                title="Satria Background"
+                src="https://www.youtube.com/embed/T4mN6cCDjok?autoplay=1&mute=1&controls=0&playsinline=1&modestbranding=1&loop=1&playlist=T4mN6cCDjok&showinfo=0&rel=0&iv_load_policy=3"
+                frameborder="0"
+                allow="autoplay; encrypted-media; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+            </div>
+            <div class="hero-video-scrim"></div>
+          </div>
+
+          <div class="pills reveal-item">
+            <span class="pill">student-led</span><span class="pill">first film</span><span class="pill">game dev</span>
+          </div>
+          <h1 class="title reveal-item">Cinematic <span class="grad">Stories</span>. Playable <span class="grad">Worlds</span>.</h1>
+          <p class="lead reveal-item">Satria Studios crafts bold, immersive experiences with a signature red–orange identity—where filmmaking and gameplay meet.</p>
+          <div class="cta reveal-item">
+            <a href="#gallery" class="btn primary magnet">View Gallery</a>
+            <a href="#contact" class="btn white magnet">Share Your Idea</a>
+          </div>
+          <div class="ticker reveal-item" aria-hidden="true">
+            <div class="marq">
+              <span>DIRECTING •</span><span>EDIT •</span><span>COLOR •</span><span>SOUND •</span><span>GAMEPLAY •</span>
+              <span>UI/UX •</span><span>POSTERS •</span><span>THUMBNAILS •</span>
+              <span>DIRECTING •</span><span>EDIT •</span><span>COLOR •</span><span>SOUND •</span><span>GAMEPLAY •</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="poster reveal-item hero-right">
+          <img src="https://uploads.onecompiler.io/43ubepym7/43ubepfgx/1000005285.jpg" alt="Satria poster">
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools row to fill space without bragging -->
+    <section class="reveal">
+      <div class="wrap">
+        <div class="tools">
+          <div class="tools-row">
+            <span class="tool">Capcut</span>
+            <span class="tool">After Effects</span>
+            <span class="tool">Blender</span>
+            <span class="tool">Premiere</span>
+            <span class="tool">Unity</span>
+            <span class="tool">Roblox</span>
+            <span class="tool">Ruwais</span>
+            <!-- duplicate for loop -->
+            <span class="tool">Capcut</span>
+            <span class="tool">After Effects</span>
+            <span class="tool">Blender</span>
+            <span class="tool">Premiere</span>
+            <span class="tool">Unity</span>
+            <span class="tool">Roblox</span>
+            <span class="tool">Ruwais</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="reveal">
+      <div class="wrap">
+        <h2 class="h">About Us</h2>
+        <p class="lead reveal-item">Satria Studios is created by Indo boys (Satria Boys). We build high-impact films and games—from concept and pre-production to cinematography, gameplay systems, and polish. Our tone: moody, thriller, and tense; our worlds: fun and playable.</p>
+      </div>
+    </section>
+
+    <!-- GALLERY (one film + stills) -->
+    <section id="gallery" class="reveal">
+      <div class="wrap">
+        <h2 class="h">Gallery</h2>
+        <div class="carousel reveal-item" id="carousel" tabindex="0" aria-label="Gallery carousel">
+          <figure class="cap"><img src="https://uploads.onecompiler.io/43ubepym7/43ubepfgx/1000005283.png" alt="First film — frame 1"></figure>
+          <figure class="cap"><img src="https://uploads.onecompiler.io/43ubepym7/43ubepfgx/1000005285.jpg" alt="Title card"></figure>
+          <figure class="cap"><img src="https://uploads.onecompiler.io/43ubepym7/43ubepfgx/1000005284.jpg" alt="Mood still"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES (keep simple/honest) -->
+    <section id="services" class="reveal">
+      <div class="wrap">
+        <h2 class="h">Our Services</h2>
+        <div class="grid">
+          <div class="card tilt reveal-item">
+            <div class="shine"></div>
+            <div class="ico">🎬</div>
+            <h3>Short Film</h3>
+            <p>Concept, shoot, and edit for small projects or school events.</p>
+          </div>
+          <div class="card tilt reveal-item">
+            <div class="shine"></div>
+            <div class="ico">🖥️</div>
+            <h3>Trailers & Edits</h3>
+            <p>Teasers, TikTok cuts, and YouTube intros with punchy pacing.</p>
+          </div>
+          <div class="card tilt reveal-item">
+            <div class="shine"></div>
+            <div class="ico">🎮</div>
+            <h3>Game Prototypes</h3>
+            <p>Roblox/Unity proof-of-concepts, simple mechanics, UI mockups.</p>
+          </div>
+          <div class="card tilt reveal-item">
+            <div class="shine"></div>
+            <div class="ico">🖼️</div>
+            <h3>Posters & Thumbnails</h3>
+            <p>Key art and social assets matching your tone and palette.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simple banner to fill space but stay true -->
+    <section class="reveal">
+      <div class="wrap banner">
+        <p>We’re new and hungry. If you’re cool with that, we’ll give full energy and clean delivery.</p>
+        <a href="#contact" class="btn primary magnet">Collaborate with Us</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="reveal">
+      <div class="wrap">
+        <h2 class="h">Share Your Idea</h2>
+        <p class="lead reveal-item">Tell us what you want to make — film concept, trailer, or small game. We’ll reply with a simple plan.</p>
+        <form id="ideaForm" class="form reveal-item" novalidate>
+          <input name="name" id="name" placeholder="Your name" required autocomplete="name" />
+          <input type="email" name="email" id="email" placeholder="Email" required autocomplete="email" />
+          <textarea name="idea" id="idea" placeholder="Describe your idea (go wild!)" required></textarea>
+          <input type="hidden" name="_subject" value="New idea from Satria Studios" />
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <button type="submit" class="btn primary magnet">Send Idea</button>
+          <span class="note" id="formNote" aria-live="polite"></span>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="wrap footgrid">
+        <small>© 2025 Satria Studios — All Rights Reserved. (Made By Rizqi)</small>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="#" aria-label="TikTok">TT</a>
+        </div>
+        <a class="btn white magnet" href="#contact">Start Something</a>
+      </div>
+    </footer>
+  </main>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite">Thanks! Your idea is sent.</div>
+
+<!-- Lightbox -->
+<div class="light" id="light" role="dialog" aria-modal="true">
+  <button class="x" id="lbX" aria-label="Close">✕</button>
+  <img id="lbImg" alt="">
+</div>
+</body>
+</html>
